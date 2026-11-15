@@ -1,9 +1,12 @@
 name: Nightly Build
 
 on:
+  # File GitHub (sécurité) : file d'attente, souvent 6 à 9 h de retard.
   schedule:
     - cron: '20 6 * * *'
       timezone: 'Europe/Paris'
+  # Déclenchement à l'heure par le cron externe (scripts/trigger-nightly.sh).
+  workflow_dispatch:
 
 jobs:
   build-and-deploy:

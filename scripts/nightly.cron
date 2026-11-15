@@ -1,0 +1,4 @@
+# À installer dans /etc/cron.d/programmes-tv (ou via crontab -e).
+# Le cron démarre le build à 6h20, heure de Paris, quel que soit le fuseau du serveur.
+CRON_TZ=Europe/Paris
+20 6 * * * root /usr/local/bin/trigger-nightly.sh
