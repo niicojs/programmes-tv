@@ -27,7 +27,7 @@ The data source uses XMLTV format (gzipped XML):
 | ------------ | ------------- | ------------------------------- |
 | Astro        | ^6.0.0-beta.3 | Web framework / static site gen |
 | Tailwind CSS | ^4.1          | Utility-first CSS framework     |
-| TypeScript   | ^5.9          | Type checking (strict mode)     |
+| tsrs         | 7.1.0         | Type checking (strict mode)     |
 | pnpm         | -             | Package manager                 |
 | oxfmt        | ^0.26.0       | Code formatter                  |
 | Node.js      | ES Modules    | Runtime (`"type": "module"`)    |
@@ -45,15 +45,15 @@ All commands are run from the project root using `pnpm`:
 | `pnpm build`       | Build production site to `./dist/`        |
 | `pnpm preview`     | Preview production build locally          |
 | `pnpm format`      | Format code using oxfmt                   |
-| `pnpm astro check` | Run Astro's type checking                 |
+| `pnpm typecheck`   | Run type checking with tsrs               |
 
 ### Type Checking
 
 ```bash
-pnpm astro check
+pnpm typecheck
 ```
 
-This runs Astro's built-in TypeScript checking with the strict configuration.
+This runs `tsrs --noEmit --fast` using the strict configuration in `tsconfig.json`.
 
 ### Testing
 
@@ -256,4 +256,4 @@ if (!response.ok) {
 - Write clear, concise commit messages
 - Use conventional commits when applicable: `feat:`, `fix:`, `docs:`, `refactor:`
 - Run `pnpm format` before committing
-- Run `pnpm astro check` to verify types before pushing
+- Run `pnpm typecheck` to verify types before pushing

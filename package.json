@@ -6,19 +6,22 @@
     "dev": "astro dev --port 3000",
     "build": "astro build",
     "preview": "astro preview --port 3000",
-    "format": "vp fmt"
+    "format": "vp fmt",
+    "typecheck": "tsrs --noEmit --fast"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "7.4.12",
+    "astro": "7.5.2",
     "fast-xml-parser": "^5.12.1",
-    "fflate": "^0.8.3",
+    "fflate": "^0.8.4",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.12",
-    "typescript": "^7.0.2",
+    "tsrs": "7.1.0",
     "vite-plus": "catalog:"
   },
-  "packageManager": "pnpm@12.18.0"
+  "packageManager": "pnpm@12.30.1",
+  "optionalDependencies": {
+    "@tsrs/win32-x64": "7.1.0"
+  }
 }

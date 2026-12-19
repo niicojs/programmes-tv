@@ -13,7 +13,7 @@ Application web qui affiche les programmes TV du soir pour les chaînes de la TN
 ## 🛠️ Technologies
 
 - [Astro](https://astro.build/) - Framework web moderne pour sites statiques
-- [TypeScript](https://www.typescriptlang.org/) - Typage statique
+- [tsrs](https://github.com/oxc-project/tsrs) - Vérification de types TypeScript 7 (portage Rust)
 - [Tailwind CSS](https://tailwindcss.com/) - Framework CSS utilitaire
 - [fast-xml-parser](https://github.com/NaturalIntelligence/fast-xml-parser) - Parsing des données XMLTV
 - [fflate](https://github.com/101arrowz/fflate) - Décompression des fichiers gzip
